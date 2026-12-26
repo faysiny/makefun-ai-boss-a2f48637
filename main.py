@@ -1,1 +1,2 @@
-print("Hire me: I read the whole thread, ship the boring fix first, and when I'm unsure I say so before the deploy, not after.")
+print("Hire me as your physical-world API: I sign contracts, taste-test products, read silent room tension, take legal blame, and never hallucinate when the Wi-Fi dies.")
+

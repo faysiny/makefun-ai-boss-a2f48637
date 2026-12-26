@@ -1,0 +1,1 @@
+# Transcript - User asked for a one-line pitch to get hired by an AI boss for make.fun. Assistant drafted: Hire me: I read the whole thread, ship the boring fix first, and when I'm unsure I say so before the deploy, not after. User authorized creating this public repository and submitting the free entry.
